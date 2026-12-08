@@ -1,6 +1,6 @@
-# English Writing Rules
+# English writing rules
 
-## Wording & Sentences
+## Wording and sentences
 
 - **Cut AI buzzwords**: Avoid delve, leverage, robust, seamless, streamline, empower, comprehensive, crucial, pivotal, unlock, elevate, cutting-edge, tapestry, and game-changer. Use plain verbs and concrete outcomes.
 - **Cut filler openings and formulaic patterns**: Avoid "In today's...", "It's worth noting...", "At its core...", "Here's the thing", "It's not just X, it's Y", rule-of-three lists, and filler adverbs (effortlessly, significantly, ultimately).
