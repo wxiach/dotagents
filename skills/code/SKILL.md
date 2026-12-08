@@ -12,7 +12,7 @@ description: >-
 
 ### Structure & Splitting
 
-- **Cut over-engineering**: Follow KISS. Remove dead code, single-use wrappers, and unused interfaces. Do not add extension points for hypothetical future requirements.
+- **Cut over-engineering**: Follow KISS. Remove dead code, single-use wrappers, and features or config options with no real current caller, along with their tests and docs.
 - **Single responsibility**: Follow SRP. Each module and function should own one clear job. Keep core business logic separate from UI and entry-point glue, and split long files or functions that mix unrelated responsibilities.
 - **Enforce hard rules in code**: Move enforceable constraints into types, configs, linters, tests, or hooks instead of leaving them as documentation notes.
 
