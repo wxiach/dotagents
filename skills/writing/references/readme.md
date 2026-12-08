@@ -4,7 +4,7 @@
 
 Follow one progression and scale it to the project size:
 
-1. Optional 1-3 factual `for-the-badge` shields.io badges using official product logos (`logo=...&logoColor=white`) and brand colors for stack, runtime, version, or CI.
+1. Optional 1-3 factual two-part `flat` (small rounded) shields.io badges using official product logos (`logo=...&logoColor=white&logoSize=auto`) and brand colors for version, platform, runtime, or stack. When a badge includes a logo, leave the left label empty and set `labelColor=555` so the icon stands alone without redundant label text beside it.
 2. A 1-2 sentence summary stating what the project is. A single short sentence is enough when the name and category already tell the reader what it is.
 3. Extra scope or behavior details only when they cannot be guessed from the name and summary.
 4. How to install, run, and test it.
