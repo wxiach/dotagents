@@ -2,7 +2,8 @@
 name: code
 description: >-
   Review and simplify code changes after implementation. Use when asked to
-  review or clean up changes after a feature or fix.
+  review or clean up changes after a feature or fix. Do not apply during initial
+  exploration, prototyping, or brainstorming.
 ---
 
 # Code review and cleanup

@@ -3,7 +3,8 @@ name: writing
 description: >-
   Write and revise Chinese or English technical documentation, READMEs, and UI
   copy in plain, direct prose without AI clichés. Use when creating or editing
-  Markdown docs and UI text, or when rewriting robotic text.
+  project Markdown docs and UI text, or when rewriting robotic text. Do not use
+  for personal blog posts, creative writing, or brainstorming.
 ---
 
 # Technical writing
