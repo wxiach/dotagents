@@ -15,3 +15,5 @@ Copy or link `AGENTS.md` and `skills/` into the global config directory of your 
 - **Antigravity**: `~/.gemini/config/AGENTS.md`, `~/.gemini/config/skills/`
 - **Claude Code**: `~/.claude/CLAUDE.md`, `~/.claude/skills/`
 - **Codex**: `~/.codex/AGENTS.md`, `~/.codex/skills/`
+
+Pair with [git-fence](https://github.com/wxiach/git-fence) to enforce commit size, commit message format, and protected-branch push checks via Git hooks.
