@@ -1,0 +1,17 @@
+# dotagents
+
+Shared agent rules and skills used across repositories.
+
+## Usage
+
+Copy or link `AGENTS.md` and `skills/` into the global config directory of your agent tool:
+
+- **Antigravity**: `~/.gemini/config/AGENTS.md`, `~/.gemini/config/skills/`
+- **Claude Code**: `~/.claude/CLAUDE.md`, `~/.claude/skills/`
+- **Codex**: `~/.codex/AGENTS.md`, `~/.codex/skills/`
+
+## Contents
+
+- `AGENTS.md`: Always-on rules for skill triggers, Git actions, and post-edit checks.
+- `skills/code/SKILL.md`: Code review and cleanup rules applied after implementation.
+- `skills/writing/SKILL.md`: Technical writing rules for Chinese and English docs.
