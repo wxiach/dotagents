@@ -23,4 +23,4 @@ Before writing or revising text, you MUST load the language-specific rules:
 
 ## Self-Check
 
-Read the draft before delivering. Cut or rewrite any word or sentence you would not say to a coworker in plain conversation.
+Read the draft before delivering. Cut anything already obvious from the surrounding context or commands, and rewrite any phrase you would not say to a coworker in plain conversation.
