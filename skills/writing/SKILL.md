@@ -23,4 +23,4 @@ Before writing or revising text, you MUST load the language-specific rules:
 
 ## Self-Check
 
-Read the draft before delivering. Cut anything already obvious from the surrounding context or commands, and rewrite any phrase you would not say to a coworker in plain conversation.
+For longer docs or READMEs, delegate the check to a fresh read-only subagent with the draft and the loaded language rules (to avoid author bias); if subagents are unavailable, review directly. Cut anything already obvious from the surrounding context or commands, and rewrite any phrase you would not say to a coworker in plain conversation.

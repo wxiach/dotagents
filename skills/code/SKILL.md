@@ -8,6 +8,8 @@ description: >-
 
 # Code Review & Cleanup
 
+When reviewing non-trivial changes, delegate the inspection to a fresh read-only subagent with the current `git diff` and these rules (to avoid author bias). If subagents are unavailable, review directly.
+
 ## Rules
 
 ### Structure & Splitting
