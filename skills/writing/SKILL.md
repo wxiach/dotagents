@@ -9,19 +9,23 @@ description: >-
 
 # Technical writing
 
-Before writing or revising text, you MUST load the language-specific rules:
+For READMEs, also read [references/readme.md](./references/readme.md).
 
-- For Chinese text, read [references/chinese.md](./references/chinese.md).
-- For English text, read [references/english.md](./references/english.md).
-- For READMEs, also read [references/readme.md](./references/readme.md).
+## Workflow
 
-For longer docs or READMEs, delegate the final check to a fresh read-only subagent with the draft and the loaded language rules (to avoid author bias). If subagents are unavailable, check directly.
+1. **Ground in facts**: Read the relevant code, commands, or config first so every claim matches reality.
+2. **Draft directly**: Open with the purpose or conclusion, then order details by usage flow or from simple to complex.
+3. **Final pass**: Cut anything already obvious from surrounding commands or context, and rewrite any phrase you would not say to a coworker in plain conversation.
 
-## Shared rules
+## Principles
 
-- **Lead with the point and keep order**: Open docs and sections with the purpose or conclusion before details. Group related items together and order by usage flow or from simple to complex.
-- **Split paragraphs and sections**: Keep one idea per paragraph. Fold 1-3 line notes into an existing section instead of creating standalone headings. Use lists or tables for parallel steps and comparisons, not large tables for two lines of text.
-- **Keep layout plain**: Use real Markdown headings instead of bold text. Keep list nesting within two levels and label code block languages. Skip decorative emojis, excess horizontal rules, and full-sentence bolding.
-- **Use concrete facts and active voice**: Use specific people or modules as subjects rather than abstract concepts. Address the reader directly as "you". State conditions and outcomes instead of vague praise.
-- **Use backticks only for code and keys**: Restrict backticks to code, commands, flags, filenames, and keyboard keys, not ordinary prose words.
-- **Do a final read-through**: Cut anything already obvious from the surrounding context or commands, and rewrite any phrase you would not say to a coworker in plain conversation.
+- **Keep structure plain**: One idea per paragraph; fold short 1-3 line notes into an existing section. Use real headings, labeled code blocks, and lists or tables for parallel items. Skip decorative emojis, excess horizontal rules, and full-sentence bolding.
+- **State concrete facts**: Name the specific module, command, or user action instead of vague praise, and state conditions and outcomes directly.
+- **Cut buzzwords and hype**: Skip vague modifiers and AI clichés (such as *delve*, *leverage*, *seamless*, or 「智能」「优雅」「赋能」「闭环」). If removing a word loses no concrete fact, cut it or rewrite with the actual action and outcome.
+- **Skip filler and formulaic phrasing**: Cut throat-clearing openings ("It's worth noting...", 「本文旨在」「值得注意的是」), "not X, but Y" framing, rule-of-three lists, em-dashes, and vague attributions.
+- **Reserve backticks for technical tokens**: Use backticks only for code, commands, flags, filenames, and keyboard keys, never for ordinary prose words.
+
+## Language specifics
+
+- **Chinese**: Use natural everyday phrasing instead of literal English-style modifiers, parenthetical subtitles, or invented abstract nouns; plain analogies are fine when they clarify a concept. Follow the [Chinese Technical Documentation Style Guide](https://github.com/ruanyf/document-style-guide) and use 「」 for quotes.
+- **English**: Follow the [Google Developer Documentation Style Guide](https://developers.google.com/style).
