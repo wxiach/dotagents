@@ -8,7 +8,7 @@ description: >-
 
 # Code review and cleanup
 
-When reviewing non-trivial changes, delegate the inspection to a fresh read-only subagent with the current `git diff` and these rules (to avoid author bias). If subagents are unavailable, review directly.
+Review the `git diff` directly against these rules. Only delegate to a fresh read-only subagent for large, multi-file, or high-risk changes, or when the user asks for an independent review.
 
 ## Rules
 
@@ -21,15 +21,5 @@ When reviewing non-trivial changes, delegate the inspection to a fresh read-only
 
 ### Style and comments
 
-- **Keep control flow plain**: Prefer standard `if/else`, `for...of`, and named functions. Avoid nested ternaries, complex chained `reduce`, or overly clever generics.
-- **Flatten nesting**: Use early `return` or `continue` to reduce indentation, and add blank lines between distinct logical steps.
-- **Default to no comments**: Let clear names and small functions explain the code. Add a brief Chinese comment only when omitting it could make a future developer or AI mistake intentional code for a bug or dead code (such as API quirks, legacy compatibility, or workarounds).
-
-## Examples
-
-| Bad | Good |
-|---|---|
-| Factory, Strategy, and abstract base class for one implementation | A single named function |
-| Business rules embedded inside a 1,000-line UI callback | Extracted into a pure logic module with unit tests |
-| `a ? b : c ? d : e` | Standard `if/else` or a small helper function |
-| `// 遍历数组并过滤空项` | `// 兼容旧版存储键，避免升级后丢失历史数据` |
+- **Keep control flow plain**: Match the project's existing conventions and linter rules. Prefer flat, readable control flow (early returns, clear named functions) over deeply nested blocks, nested ternaries, or overly clever abstractions.
+- **Default to no comments**: Let clear names and small functions explain the code. Add a brief comment in the repository's language (defaulting to Chinese) only when omitting it could make a future developer or AI mistake intentional code for a bug or dead code (such as API quirks, legacy compatibility, or workarounds).
