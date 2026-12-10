@@ -2,6 +2,7 @@
 
 These rules apply across all repositories. When a rule conflicts with a project's own `AGENTS.md` or tooling config, follow the project for that specific rule and keep the rest active.
 
+- When a request mixes unrelated goals (such as refactoring, behavior changes, and docs or i18n), propose a split into separate focused tasks or PRs first and work through them one at a time instead of batching all changes together.
 - Do not run `git commit`, `git push`, `git tag`, or publish a release without explicit user approval.
 - Before committing, stage only the files for one logical change, and split oversized or mixed changes into separate commits. Do not use `git add .`, `git add -A`, or `--no-verify`.
 - Use Conventional Commits (such as `feat:`, `fix:`, `docs:`, or `refactor:`) with concise subjects (100 characters or fewer).
